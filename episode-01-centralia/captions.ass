@@ -1,0 +1,137 @@
+[Script Info]
+Title: Centralia captions
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,3,3,0,2,240,240,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.79,Default,,0,0,0,,In Pennsylvania, there is a town where the
+Dialogue: 0,0:00:02.79,0:00:04.88,Default,,0,0,0,,fire is not in a building.
+Dialogue: 0,0:00:04.88,0:00:06.97,Default,,0,0,0,,It is under the town itself.
+Dialogue: 0,0:00:06.97,0:00:09.76,Default,,0,0,0,,For more than sixty years, coal has been
+Dialogue: 0,0:00:09.76,0:00:12.55,Default,,0,0,0,,burning beneath its streets — and nobody has
+Dialogue: 0,0:00:12.55,0:00:14.65,Default,,0,0,0,,been able to put it out.
+Dialogue: 0,0:00:14.65,0:00:17.44,Default,,0,0,0,,This is Centralia, the American town that had
+Dialogue: 0,0:00:17.44,0:00:20.23,Default,,0,0,0,,to be erased because the ground beneath it
+Dialogue: 0,0:00:20.23,0:00:20.92,Default,,0,0,0,,caught fire.
+Dialogue: 0,0:00:21.26,0:00:24.47,Default,,0,0,0,,Centralia sits in Columbia County, in Pennsylvania's
+Dialogue: 0,0:00:24.47,0:00:25.84,Default,,0,0,0,,anthracite coal region.
+Dialogue: 0,0:00:25.84,0:00:29.51,Default,,0,0,0,,Coal was first mined here in 1842, and
+Dialogue: 0,0:00:29.51,0:00:32.72,Default,,0,0,0,,the borough grew up around the mines.
+Dialogue: 0,0:00:32.72,0:00:36.39,Default,,0,0,0,,At its peak in 1890, nearly twenty-eight hundred
+Dialogue: 0,0:00:36.39,0:00:37.77,Default,,0,0,0,,people lived here.
+Dialogue: 0,0:00:37.77,0:00:41.43,Default,,0,0,0,,By 1962, about eleven hundred remained — a
+Dialogue: 0,0:00:41.43,0:00:45.10,Default,,0,0,0,,small town, built directly above a maze of
+Dialogue: 0,0:00:45.10,0:00:47.85,Default,,0,0,0,,old mine workings and coal seams.
+Dialogue: 0,0:00:48.19,0:00:51.92,Default,,0,0,0,,The fire was first reported on May 27th,
+Dialogue: 0,0:00:51.92,0:00:54.25,Default,,0,0,0,,1962, just before Memorial Day.
+Dialogue: 0,0:00:54.25,0:00:57.51,Default,,0,0,0,,According to the Pennsylvania Department of Environmental
+Dialogue: 0,0:00:57.51,0:01:00.77,Default,,0,0,0,,Protection, it reportedly began as a controlled
+Dialogue: 0,0:01:00.77,0:01:04.50,Default,,0,0,0,,burning of residential trash in an abandoned strip-mine
+Dialogue: 0,0:01:04.50,0:01:08.23,Default,,0,0,0,,pit near a cemetery, just outside the borough.
+Dialogue: 0,0:01:08.23,0:01:11.96,Default,,0,0,0,,The pit was about seventy-five feet wide and
+Dialogue: 0,0:01:11.96,0:01:13.36,Default,,0,0,0,,fifty feet deep.
+Dialogue: 0,0:01:13.69,0:01:17.09,Default,,0,0,0,,Exactly how the first flames started is still
+Dialogue: 0,0:01:17.09,0:01:20.49,Default,,0,0,0,,debated — other theories include hot ashes dumped
+Dialogue: 0,0:01:20.49,0:01:23.88,Default,,0,0,0,,in the pit, or an older mine fire
+Dialogue: 0,0:01:23.88,0:01:25.16,Default,,0,0,0,,reaching the surface.
+Dialogue: 0,0:01:25.16,0:01:28.56,Default,,0,0,0,,But the most widely accepted account is this:
+Dialogue: 0,0:01:28.56,0:01:31.10,Default,,0,0,0,,a protective barrier of non-combustible material
+Dialogue: 0,0:01:31.10,0:01:34.50,Default,,0,0,0,,that should have sealed the pit was missing
+Dialogue: 0,0:01:34.50,0:01:35.35,Default,,0,0,0,,or incomplete.
+Dialogue: 0,0:01:35.35,0:01:38.75,Default,,0,0,0,,So the trash fire spread into coal refuse…
+Dialogue: 0,0:01:38.75,0:01:42.15,Default,,0,0,0,,and then into the abandoned mine workings below.
+Dialogue: 0,0:01:42.15,0:01:45.55,Default,,0,0,0,,A cleanup fire had found a fuel supply
+Dialogue: 0,0:01:45.55,0:01:47.67,Default,,0,0,0,,that could burn for generations.
+Dialogue: 0,0:01:48.00,0:01:51.42,Default,,0,0,0,,At first, almost no one understood the scale
+Dialogue: 0,0:01:51.42,0:01:53.12,Default,,0,0,0,,of what was happening.
+Dialogue: 0,0:01:53.12,0:01:56.54,Default,,0,0,0,,Between 1962 and 1978, state and federal governments
+Dialogue: 0,0:01:56.54,0:01:59.52,Default,,0,0,0,,spent about three point three million dollars
+Dialogue: 0,0:01:59.52,0:02:02.94,Default,,0,0,0,,trying to control the fire — digging, drilling,
+Dialogue: 0,0:02:02.94,0:02:06.35,Default,,0,0,0,,and flushing material underground to cut off its
+Dialogue: 0,0:02:06.35,0:02:06.78,Default,,0,0,0,,oxygen.
+Dialogue: 0,0:02:06.78,0:02:08.49,Default,,0,0,0,,The results were limited.
+Dialogue: 0,0:02:08.49,0:02:11.90,Default,,0,0,0,,The fire kept moving through the old workings,
+Dialogue: 0,0:02:11.90,0:02:15.31,Default,,0,0,0,,at depths of up to three hundred feet.
+Dialogue: 0,0:02:15.65,0:02:19.13,Default,,0,0,0,,As the years passed, the danger stopped being
+Dialogue: 0,0:02:19.13,0:02:19.56,Default,,0,0,0,,theoretical.
+Dialogue: 0,0:02:19.56,0:02:23.04,Default,,0,0,0,,Carbon monoxide from the fire seeped into homes.
+Dialogue: 0,0:02:23.04,0:02:25.22,Default,,0,0,0,,The ground began to subside.
+Dialogue: 0,0:02:25.22,0:02:28.70,Default,,0,0,0,,Steam and smoke rose through cracks in the
+Dialogue: 0,0:02:28.70,0:02:29.14,Default,,0,0,0,,earth.
+Dialogue: 0,0:02:29.14,0:02:32.62,Default,,0,0,0,,Centralia was living on top of a slow-moving
+Dialogue: 0,0:02:32.62,0:02:36.10,Default,,0,0,0,,disaster — and in 1981, it nearly claimed
+Dialogue: 0,0:02:36.10,0:02:36.97,Default,,0,0,0,,a child.
+Dialogue: 0,0:02:37.30,0:02:40.46,Default,,0,0,0,,On February 14th, 1981, twelve-year-old Todd Domboski
+Dialogue: 0,0:02:40.46,0:02:44.08,Default,,0,0,0,,was in his grandmother's backyard when the ground
+Dialogue: 0,0:02:44.08,0:02:45.88,Default,,0,0,0,,suddenly opened beneath him.
+Dialogue: 0,0:02:45.88,0:02:49.50,Default,,0,0,0,,He fell into a sinkhole about four feet
+Dialogue: 0,0:02:49.50,0:02:53.11,Default,,0,0,0,,wide and roughly one hundred fifty feet deep.
+Dialogue: 0,0:02:53.11,0:02:56.73,Default,,0,0,0,,He survived by grabbing a tree root, and
+Dialogue: 0,0:02:56.73,0:02:59.44,Default,,0,0,0,,his fourteen-year-old cousin pulled him out.
+Dialogue: 0,0:02:59.44,0:03:03.05,Default,,0,0,0,,The steam rising from that hole contained a
+Dialogue: 0,0:03:03.05,0:03:05.31,Default,,0,0,0,,lethal level of carbon monoxide.
+Dialogue: 0,0:03:05.31,0:03:08.92,Default,,0,0,0,,After that day, Centralia could no longer be
+Dialogue: 0,0:03:08.92,0:03:09.37,Default,,0,0,0,,ignored.
+Dialogue: 0,0:03:09.71,0:03:13.70,Default,,0,0,0,,In 1983, a federal study estimated it would
+Dialogue: 0,0:03:13.70,0:03:17.19,Default,,0,0,0,,cost about six hundred sixty-three million dollars
+Dialogue: 0,0:03:17.19,0:03:19.18,Default,,0,0,0,,to extinguish the fire.
+Dialogue: 0,0:03:19.18,0:03:21.67,Default,,0,0,0,,Instead, Congress appropriated forty-two million
+Dialogue: 0,0:03:21.67,0:03:25.66,Default,,0,0,0,,dollars to buy out residents and relocate them.
+Dialogue: 0,0:03:25.66,0:03:29.15,Default,,0,0,0,,Between 1985 and 1991, five hundred forty-five
+Dialogue: 0,0:03:29.15,0:03:33.14,Default,,0,0,0,,homes and businesses were acquired, and most were
+Dialogue: 0,0:03:33.14,0:03:33.64,Default,,0,0,0,,demolished.
+Dialogue: 0,0:03:33.64,0:03:37.63,Default,,0,0,0,,A town of more than a thousand people
+Dialogue: 0,0:03:37.63,0:03:39.12,Default,,0,0,0,,was deliberately emptied.
+Dialogue: 0,0:03:39.46,0:03:42.18,Default,,0,0,0,,In 1992, Pennsylvania began condemnation proceedings
+Dialogue: 0,0:03:42.18,0:03:43.99,Default,,0,0,0,,against the remaining properties.
+Dialogue: 0,0:03:43.99,0:03:47.17,Default,,0,0,0,,Centralia's ZIP code was withdrawn in 2002.
+Dialogue: 0,0:03:47.17,0:03:50.80,Default,,0,0,0,,But a few residents refused to leave the
+Dialogue: 0,0:03:50.80,0:03:53.06,Default,,0,0,0,,only home they had known.
+Dialogue: 0,0:03:53.06,0:03:56.69,Default,,0,0,0,,In 2013, the state reached a settlement allowing
+Dialogue: 0,0:03:56.69,0:04:00.32,Default,,0,0,0,,the remaining residents to stay for the rest
+Dialogue: 0,0:04:00.32,0:04:03.95,Default,,0,0,0,,of their lives — after which their properties
+Dialogue: 0,0:04:03.95,0:04:06.22,Default,,0,0,0,,would pass to the state.
+Dialogue: 0,0:04:06.22,0:04:09.85,Default,,0,0,0,,The 2020 census counted just five people in
+Dialogue: 0,0:04:09.85,0:04:12.57,Default,,0,0,0,,Centralia, making it the least-populated municipality
+Dialogue: 0,0:04:12.57,0:04:13.48,Default,,0,0,0,,in Pennsylvania.
+Dialogue: 0,0:04:13.81,0:04:16.41,Default,,0,0,0,,Even the highway could not survive.
+Dialogue: 0,0:04:16.41,0:04:19.87,Default,,0,0,0,,A stretch of Pennsylvania Route 61 was so
+Dialogue: 0,0:04:19.87,0:04:23.34,Default,,0,0,0,,damaged by subsidence that it was closed in
+Dialogue: 0,0:04:23.34,0:04:25.07,Default,,0,0,0,,the early nineteen nineties.
+Dialogue: 0,0:04:25.07,0:04:28.54,Default,,0,0,0,,The abandoned road, covered in spray paint by
+Dialogue: 0,0:04:28.54,0:04:31.57,Default,,0,0,0,,visitors, became known as the Graffiti Highway
+Dialogue: 0,0:04:31.57,0:04:35.04,Default,,0,0,0,,— until its private owner buried it under
+Dialogue: 0,0:04:35.04,0:04:38.50,Default,,0,0,0,,thousands of tons of dirt in April 2020.
+Dialogue: 0,0:04:38.83,0:04:42.39,Default,,0,0,0,,Today, Centralia is a grid of streets with
+Dialogue: 0,0:04:42.39,0:04:45.06,Default,,0,0,0,,almost no town left on them.
+Dialogue: 0,0:04:45.06,0:04:48.61,Default,,0,0,0,,The state still monitors the fire, and the
+Dialogue: 0,0:04:48.61,0:04:51.28,Default,,0,0,0,,Department of Environmental Protection warns that
+Dialogue: 0,0:04:51.28,0:04:54.83,Default,,0,0,0,,the area is extremely dangerous — dangerous gases
+Dialogue: 0,0:04:54.83,0:04:58.39,Default,,0,0,0,,are present, and the ground can collapse without
+Dialogue: 0,0:04:58.39,0:04:58.83,Default,,0,0,0,,warning.
+Dialogue: 0,0:04:58.83,0:05:01.94,Default,,0,0,0,,Some estimates suggest the coal beneath Centralia
+Dialogue: 0,0:05:01.94,0:05:05.50,Default,,0,0,0,,could keep burning for another two hundred fifty
+Dialogue: 0,0:05:05.50,0:05:05.94,Default,,0,0,0,,years.
+Dialogue: 0,0:05:05.94,0:05:09.50,Default,,0,0,0,,That is an estimate, not a certainty —
+Dialogue: 0,0:05:09.50,0:05:13.05,Default,,0,0,0,,but either way, this fire will almost certainly
+Dialogue: 0,0:05:13.05,0:05:15.27,Default,,0,0,0,,outlive everyone watching this video.
+Dialogue: 0,0:05:15.61,0:05:18.31,Default,,0,0,0,,Centralia was not destroyed by an earthquake,
+Dialogue: 0,0:05:18.31,0:05:20.25,Default,,0,0,0,,a flood, or a war.
+Dialogue: 0,0:05:20.25,0:05:23.34,Default,,0,0,0,,It was undone by a fire nobody could
+Dialogue: 0,0:05:23.34,0:05:26.44,Default,,0,0,0,,reach, in a town built on the very
+Dialogue: 0,0:05:26.44,0:05:27.60,Default,,0,0,0,,thing that burned.
+Dialogue: 0,0:05:27.60,0:05:30.69,Default,,0,0,0,,So here is my question for you: if
+Dialogue: 0,0:05:30.69,0:05:33.40,Default,,0,0,0,,your hometown were slowly burning beneath your
+Dialogue: 0,0:05:33.40,0:05:36.49,Default,,0,0,0,,feet, would you take the buyout and leave
+Dialogue: 0,0:05:36.49,0:05:38.43,Default,,0,0,0,,— or would you stay?
+Dialogue: 0,0:05:38.43,0:05:40.36,Default,,0,0,0,,Tell me in the comments.
+Dialogue: 0,0:05:40.36,0:05:43.46,Default,,0,0,0,,And tell me which state we should visit
+Dialogue: 0,0:05:43.46,0:05:46.16,Default,,0,0,0,,next, because every state has a secret.
+Dialogue: 0,0:05:46.16,0:05:47.32,Default,,0,0,0,,This was Pennsylvania's.

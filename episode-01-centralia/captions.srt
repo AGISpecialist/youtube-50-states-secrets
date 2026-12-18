@@ -1,0 +1,496 @@
+1
+00:00:00,000 --> 00:00:02,789
+In Pennsylvania, there is a town where the
+
+2
+00:00:02,789 --> 00:00:04,882
+fire is not in a building.
+
+3
+00:00:04,882 --> 00:00:06,974
+It is under the town itself.
+
+4
+00:00:06,974 --> 00:00:09,764
+For more than sixty years, coal has been
+
+5
+00:00:09,764 --> 00:00:12,553
+burning beneath its streets — and nobody has
+
+6
+00:00:12,553 --> 00:00:14,646
+been able to put it out.
+
+7
+00:00:14,646 --> 00:00:17,435
+This is Centralia, the American town that had
+
+8
+00:00:17,435 --> 00:00:20,225
+to be erased because the ground beneath it
+
+9
+00:00:20,225 --> 00:00:20,923
+caught fire.
+
+10
+00:00:21,256 --> 00:00:24,466
+Centralia sits in Columbia County, in Pennsylvania's
+
+11
+00:00:24,466 --> 00:00:25,842
+anthracite coal region.
+
+12
+00:00:25,842 --> 00:00:29,510
+Coal was first mined here in 1842, and
+
+13
+00:00:29,510 --> 00:00:32,721
+the borough grew up around the mines.
+
+14
+00:00:32,721 --> 00:00:36,389
+At its peak in 1890, nearly twenty-eight hundred
+
+15
+00:00:36,389 --> 00:00:37,765
+people lived here.
+
+16
+00:00:37,765 --> 00:00:41,434
+By 1962, about eleven hundred remained — a
+
+17
+00:00:41,434 --> 00:00:45,102
+small town, built directly above a maze of
+
+18
+00:00:45,102 --> 00:00:47,854
+old mine workings and coal seams.
+
+19
+00:00:48,187 --> 00:00:51,916
+The fire was first reported on May 27th,
+
+20
+00:00:51,916 --> 00:00:54,246
+1962, just before Memorial Day.
+
+21
+00:00:54,246 --> 00:00:57,509
+According to the Pennsylvania Department of Environmental
+
+22
+00:00:57,509 --> 00:01:00,772
+Protection, it reportedly began as a controlled
+
+23
+00:01:00,772 --> 00:01:04,500
+burning of residential trash in an abandoned strip-mine
+
+24
+00:01:04,500 --> 00:01:08,229
+pit near a cemetery, just outside the borough.
+
+25
+00:01:08,229 --> 00:01:11,958
+The pit was about seventy-five feet wide and
+
+26
+00:01:11,958 --> 00:01:13,356
+fifty feet deep.
+
+27
+00:01:13,690 --> 00:01:17,088
+Exactly how the first flames started is still
+
+28
+00:01:17,088 --> 00:01:20,485
+debated — other theories include hot ashes dumped
+
+29
+00:01:20,485 --> 00:01:23,883
+in the pit, or an older mine fire
+
+30
+00:01:23,883 --> 00:01:25,157
+reaching the surface.
+
+31
+00:01:25,157 --> 00:01:28,555
+But the most widely accepted account is this:
+
+32
+00:01:28,555 --> 00:01:31,104
+a protective barrier of non-combustible material
+
+33
+00:01:31,104 --> 00:01:34,502
+that should have sealed the pit was missing
+
+34
+00:01:34,502 --> 00:01:35,351
+or incomplete.
+
+35
+00:01:35,351 --> 00:01:38,749
+So the trash fire spread into coal refuse…
+
+36
+00:01:38,749 --> 00:01:42,147
+and then into the abandoned mine workings below.
+
+37
+00:01:42,147 --> 00:01:45,545
+A cleanup fire had found a fuel supply
+
+38
+00:01:45,545 --> 00:01:47,668
+that could burn for generations.
+
+39
+00:01:48,002 --> 00:01:51,416
+At first, almost no one understood the scale
+
+40
+00:01:51,416 --> 00:01:53,123
+of what was happening.
+
+41
+00:01:53,123 --> 00:01:56,537
+Between 1962 and 1978, state and federal governments
+
+42
+00:01:56,537 --> 00:01:59,524
+spent about three point three million dollars
+
+43
+00:01:59,524 --> 00:02:02,938
+trying to control the fire — digging, drilling,
+
+44
+00:02:02,938 --> 00:02:06,352
+and flushing material underground to cut off its
+
+45
+00:02:06,352 --> 00:02:06,779
+oxygen.
+
+46
+00:02:06,779 --> 00:02:08,486
+The results were limited.
+
+47
+00:02:08,486 --> 00:02:11,900
+The fire kept moving through the old workings,
+
+48
+00:02:11,900 --> 00:02:15,314
+at depths of up to three hundred feet.
+
+49
+00:02:15,647 --> 00:02:19,128
+As the years passed, the danger stopped being
+
+50
+00:02:19,128 --> 00:02:19,563
+theoretical.
+
+51
+00:02:19,563 --> 00:02:23,044
+Carbon monoxide from the fire seeped into homes.
+
+52
+00:02:23,044 --> 00:02:25,219
+The ground began to subside.
+
+53
+00:02:25,219 --> 00:02:28,700
+Steam and smoke rose through cracks in the
+
+54
+00:02:28,700 --> 00:02:29,135
+earth.
+
+55
+00:02:29,135 --> 00:02:32,616
+Centralia was living on top of a slow-moving
+
+56
+00:02:32,616 --> 00:02:36,097
+disaster — and in 1981, it nearly claimed
+
+57
+00:02:36,097 --> 00:02:36,967
+a child.
+
+58
+00:02:37,300 --> 00:02:40,463
+On February 14th, 1981, twelve-year-old Todd Domboski
+
+59
+00:02:40,463 --> 00:02:44,077
+was in his grandmother's backyard when the ground
+
+60
+00:02:44,077 --> 00:02:45,884
+suddenly opened beneath him.
+
+61
+00:02:45,884 --> 00:02:49,498
+He fell into a sinkhole about four feet
+
+62
+00:02:49,498 --> 00:02:53,112
+wide and roughly one hundred fifty feet deep.
+
+63
+00:02:53,112 --> 00:02:56,726
+He survived by grabbing a tree root, and
+
+64
+00:02:56,726 --> 00:02:59,436
+his fourteen-year-old cousin pulled him out.
+
+65
+00:02:59,436 --> 00:03:03,050
+The steam rising from that hole contained a
+
+66
+00:03:03,050 --> 00:03:05,309
+lethal level of carbon monoxide.
+
+67
+00:03:05,309 --> 00:03:08,923
+After that day, Centralia could no longer be
+
+68
+00:03:08,923 --> 00:03:09,374
+ignored.
+
+69
+00:03:09,708 --> 00:03:13,696
+In 1983, a federal study estimated it would
+
+70
+00:03:13,696 --> 00:03:17,186
+cost about six hundred sixty-three million dollars
+
+71
+00:03:17,186 --> 00:03:19,180
+to extinguish the fire.
+
+72
+00:03:19,180 --> 00:03:21,673
+Instead, Congress appropriated forty-two million
+
+73
+00:03:21,673 --> 00:03:25,662
+dollars to buy out residents and relocate them.
+
+74
+00:03:25,662 --> 00:03:29,152
+Between 1985 and 1991, five hundred forty-five
+
+75
+00:03:29,152 --> 00:03:33,140
+homes and businesses were acquired, and most were
+
+76
+00:03:33,140 --> 00:03:33,639
+demolished.
+
+77
+00:03:33,639 --> 00:03:37,627
+A town of more than a thousand people
+
+78
+00:03:37,627 --> 00:03:39,123
+was deliberately emptied.
+
+79
+00:03:39,456 --> 00:03:42,178
+In 1992, Pennsylvania began condemnation proceedings
+
+80
+00:03:42,178 --> 00:03:43,992
+against the remaining properties.
+
+81
+00:03:43,992 --> 00:03:47,167
+Centralia's ZIP code was withdrawn in 2002.
+
+82
+00:03:47,167 --> 00:03:50,796
+But a few residents refused to leave the
+
+83
+00:03:50,796 --> 00:03:53,064
+only home they had known.
+
+84
+00:03:53,064 --> 00:03:56,692
+In 2013, the state reached a settlement allowing
+
+85
+00:03:56,692 --> 00:04:00,321
+the remaining residents to stay for the rest
+
+86
+00:04:00,321 --> 00:04:03,950
+of their lives — after which their properties
+
+87
+00:04:03,950 --> 00:04:06,217
+would pass to the state.
+
+88
+00:04:06,217 --> 00:04:09,846
+The 2020 census counted just five people in
+
+89
+00:04:09,846 --> 00:04:12,568
+Centralia, making it the least-populated municipality
+
+90
+00:04:12,568 --> 00:04:13,475
+in Pennsylvania.
+
+91
+00:04:13,808 --> 00:04:16,407
+Even the highway could not survive.
+
+92
+00:04:16,407 --> 00:04:19,873
+A stretch of Pennsylvania Route 61 was so
+
+93
+00:04:19,873 --> 00:04:23,339
+damaged by subsidence that it was closed in
+
+94
+00:04:23,339 --> 00:04:25,072
+the early nineteen nineties.
+
+95
+00:04:25,072 --> 00:04:28,537
+The abandoned road, covered in spray paint by
+
+96
+00:04:28,537 --> 00:04:31,570
+visitors, became known as the Graffiti Highway
+
+97
+00:04:31,570 --> 00:04:35,035
+— until its private owner buried it under
+
+98
+00:04:35,035 --> 00:04:38,501
+thousands of tons of dirt in April 2020.
+
+99
+00:04:38,834 --> 00:04:42,389
+Today, Centralia is a grid of streets with
+
+100
+00:04:42,389 --> 00:04:45,056
+almost no town left on them.
+
+101
+00:04:45,056 --> 00:04:48,611
+The state still monitors the fire, and the
+
+102
+00:04:48,611 --> 00:04:51,277
+Department of Environmental Protection warns that
+
+103
+00:04:51,277 --> 00:04:54,832
+the area is extremely dangerous — dangerous gases
+
+104
+00:04:54,832 --> 00:04:58,387
+are present, and the ground can collapse without
+
+105
+00:04:58,387 --> 00:04:58,831
+warning.
+
+106
+00:04:58,831 --> 00:05:01,942
+Some estimates suggest the coal beneath Centralia
+
+107
+00:05:01,942 --> 00:05:05,497
+could keep burning for another two hundred fifty
+
+108
+00:05:05,497 --> 00:05:05,942
+years.
+
+109
+00:05:05,942 --> 00:05:09,497
+That is an estimate, not a certainty —
+
+110
+00:05:09,497 --> 00:05:13,052
+but either way, this fire will almost certainly
+
+111
+00:05:13,052 --> 00:05:15,273
+outlive everyone watching this video.
+
+112
+00:05:15,607 --> 00:05:18,314
+Centralia was not destroyed by an earthquake,
+
+113
+00:05:18,314 --> 00:05:20,248
+a flood, or a war.
+
+114
+00:05:20,248 --> 00:05:23,343
+It was undone by a fire nobody could
+
+115
+00:05:23,343 --> 00:05:26,437
+reach, in a town built on the very
+
+116
+00:05:26,437 --> 00:05:27,597
+thing that burned.
+
+117
+00:05:27,597 --> 00:05:30,692
+So here is my question for you: if
+
+118
+00:05:30,692 --> 00:05:33,399
+your hometown were slowly burning beneath your
+
+119
+00:05:33,399 --> 00:05:36,493
+feet, would you take the buyout and leave
+
+120
+00:05:36,493 --> 00:05:38,427
+— or would you stay?
+
+121
+00:05:38,427 --> 00:05:40,361
+Tell me in the comments.
+
+122
+00:05:40,361 --> 00:05:43,456
+And tell me which state we should visit
+
+123
+00:05:43,456 --> 00:05:46,163
+next, because every state has a secret.
+
+124
+00:05:46,163 --> 00:05:47,324
+This was Pennsylvania's.
+

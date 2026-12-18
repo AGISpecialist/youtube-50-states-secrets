@@ -1,0 +1,140 @@
+[Script Info]
+Title: DB Cooper captions
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,3,3,0,2,240,240,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.11,Default,,0,0,0,,On a freezing night in November 1971, a
+Dialogue: 0,0:00:03.11,0:00:06.23,Default,,0,0,0,,man in a business suit opened the back
+Dialogue: 0,0:00:06.23,0:00:09.34,Default,,0,0,0,,stairs of a passenger jet, stepped into the
+Dialogue: 0,0:00:09.34,0:00:12.06,Default,,0,0,0,,darkness with two hundred thousand dollars, and
+Dialogue: 0,0:00:12.06,0:00:12.45,Default,,0,0,0,,vanished.
+Dialogue: 0,0:00:12.45,0:00:14.40,Default,,0,0,0,,No body was ever found.
+Dialogue: 0,0:00:14.40,0:00:16.34,Default,,0,0,0,,No name was ever proven.
+Dialogue: 0,0:00:16.34,0:00:19.46,Default,,0,0,0,,And more than fifty years later, this remains
+Dialogue: 0,0:00:19.46,0:00:22.18,Default,,0,0,0,,the only unsolved airline hijacking in American
+Dialogue: 0,0:00:22.18,0:00:22.57,Default,,0,0,0,,history.
+Dialogue: 0,0:00:22.57,0:00:25.68,Default,,0,0,0,,His name, or at least the name he
+Dialogue: 0,0:00:25.68,0:00:27.24,Default,,0,0,0,,gave, was Dan Cooper.
+Dialogue: 0,0:00:27.59,0:00:30.77,Default,,0,0,0,,It began on November 24th, 1971, the day
+Dialogue: 0,0:00:30.77,0:00:32.76,Default,,0,0,0,,before Thanksgiving, in Portland, Oregon.
+Dialogue: 0,0:00:32.76,0:00:35.94,Default,,0,0,0,,A quiet man who appeared to be in
+Dialogue: 0,0:00:35.94,0:00:39.12,Default,,0,0,0,,his mid-forties bought a one-way ticket with cash
+Dialogue: 0,0:00:39.12,0:00:42.30,Default,,0,0,0,,for Northwest Orient Flight 305, a short flight
+Dialogue: 0,0:00:42.30,0:00:43.10,Default,,0,0,0,,to Seattle.
+Dialogue: 0,0:00:43.10,0:00:46.28,Default,,0,0,0,,He wore a dark suit, a white shirt,
+Dialogue: 0,0:00:46.28,0:00:47.87,Default,,0,0,0,,and a black tie.
+Dialogue: 0,0:00:47.87,0:00:50.26,Default,,0,0,0,,He ordered a bourbon and soda.
+Dialogue: 0,0:00:50.26,0:00:53.44,Default,,0,0,0,,Nothing about him looked like a man about
+Dialogue: 0,0:00:53.44,0:00:55.03,Default,,0,0,0,,to disappear from history.
+Dialogue: 0,0:00:55.38,0:00:57.93,Default,,0,0,0,,Shortly after takeoff, Cooper handed a flight
+Dialogue: 0,0:00:57.93,0:00:59.03,Default,,0,0,0,,attendant a note.
+Dialogue: 0,0:00:59.03,0:01:01.94,Default,,0,0,0,,It said he had a bomb in his
+Dialogue: 0,0:01:01.94,0:01:02.31,Default,,0,0,0,,briefcase.
+Dialogue: 0,0:01:02.31,0:01:05.23,Default,,0,0,0,,When she sat beside him, he opened the
+Dialogue: 0,0:01:05.23,0:01:08.14,Default,,0,0,0,,case just enough to show wires and red-colored
+Dialogue: 0,0:01:08.14,0:01:08.51,Default,,0,0,0,,sticks.
+Dialogue: 0,0:01:08.51,0:01:11.43,Default,,0,0,0,,Then he dictated his demands: two hundred thousand
+Dialogue: 0,0:01:11.43,0:01:13.98,Default,,0,0,0,,dollars in twenty-dollar bills, and four parachutes,
+Dialogue: 0,0:01:13.98,0:01:16.90,Default,,0,0,0,,waiting for him when the plane landed in
+Dialogue: 0,0:01:16.90,0:01:17.26,Default,,0,0,0,,Seattle.
+Dialogue: 0,0:01:17.61,0:01:20.38,Default,,0,0,0,,For hours, Flight 305 circled while authorities
+Dialogue: 0,0:01:20.38,0:01:22.36,Default,,0,0,0,,gathered the money and parachutes.
+Dialogue: 0,0:01:22.36,0:01:25.53,Default,,0,0,0,,When the jet finally landed in Seattle, Cooper
+Dialogue: 0,0:01:25.53,0:01:28.30,Default,,0,0,0,,exchanged all thirty-six passengers for the ransom.
+Dialogue: 0,0:01:28.30,0:01:31.47,Default,,0,0,0,,But he kept several crew members aboard, and
+Dialogue: 0,0:01:31.47,0:01:33.06,Default,,0,0,0,,he was not finished.
+Dialogue: 0,0:01:33.06,0:01:36.23,Default,,0,0,0,,The plane would take off again, this time
+Dialogue: 0,0:01:36.23,0:01:39.39,Default,,0,0,0,,heading south, toward Mexico City, with its rear
+Dialogue: 0,0:01:39.39,0:01:41.77,Default,,0,0,0,,stairs ready to open in flight.
+Dialogue: 0,0:01:42.12,0:01:44.53,Default,,0,0,0,,Somewhere over southwestern Washington, a little
+Dialogue: 0,0:01:44.53,0:01:47.74,Default,,0,0,0,,after eight o'clock that night, the crew felt
+Dialogue: 0,0:01:47.74,0:01:48.94,Default,,0,0,0,,the aircraft shift.
+Dialogue: 0,0:01:48.94,0:01:52.15,Default,,0,0,0,,Cooper had lowered the rear stairs of the
+Dialogue: 0,0:01:52.15,0:01:55.36,Default,,0,0,0,,Boeing 727 and jumped into cold rain and
+Dialogue: 0,0:01:55.36,0:01:58.57,Default,,0,0,0,,darkness, carrying the money and wearing a parachute.
+Dialogue: 0,0:01:58.57,0:02:00.98,Default,,0,0,0,,The pilots landed safely in Reno.
+Dialogue: 0,0:02:00.98,0:02:02.19,Default,,0,0,0,,Cooper was gone.
+Dialogue: 0,0:02:02.19,0:02:05.40,Default,,0,0,0,,But wait — if he survived, where did
+Dialogue: 0,0:02:05.40,0:02:06.60,Default,,0,0,0,,the money go?
+Dialogue: 0,0:02:06.95,0:02:10.02,Default,,0,0,0,,The FBI called the case NORJAK, for Northwest
+Dialogue: 0,0:02:10.02,0:02:10.41,Default,,0,0,0,,hijacking.
+Dialogue: 0,0:02:10.41,0:02:13.10,Default,,0,0,0,,Agents interviewed hundreds of people and searched
+Dialogue: 0,0:02:13.10,0:02:15.40,Default,,0,0,0,,the aircraft and the forests below.
+Dialogue: 0,0:02:15.40,0:02:18.47,Default,,0,0,0,,By the fifth anniversary of the hijacking, they
+Dialogue: 0,0:02:18.47,0:02:21.16,Default,,0,0,0,,had considered more than eight hundred suspects
+Dialogue: 0,0:02:21.16,0:02:23.85,Default,,0,0,0,,and eliminated all but about two dozen.
+Dialogue: 0,0:02:23.85,0:02:26.92,Default,,0,0,0,,Yet every lead seemed to end the same
+Dialogue: 0,0:02:26.92,0:02:30.00,Default,,0,0,0,,way: with a man who had walked into
+Dialogue: 0,0:02:30.00,0:02:33.07,Default,,0,0,0,,an airport, and never truly walked back out.
+Dialogue: 0,0:02:33.42,0:02:36.04,Default,,0,0,0,,Investigators were never sure Cooper lived through
+Dialogue: 0,0:02:36.04,0:02:36.79,Default,,0,0,0,,the jump.
+Dialogue: 0,0:02:36.79,0:02:39.78,Default,,0,0,0,,The parachute he used could not be steered
+Dialogue: 0,0:02:39.78,0:02:40.15,Default,,0,0,0,,well.
+Dialogue: 0,0:02:40.15,0:02:43.15,Default,,0,0,0,,His suit and dress shoes were poor protection
+Dialogue: 0,0:02:43.15,0:02:46.14,Default,,0,0,0,,for a rough landing in wooded country at
+Dialogue: 0,0:02:46.14,0:02:46.51,Default,,0,0,0,,night.
+Dialogue: 0,0:02:46.51,0:02:49.51,Default,,0,0,0,,And one of the parachutes he took had
+Dialogue: 0,0:02:49.51,0:02:51.38,Default,,0,0,0,,been sewn shut for training.
+Dialogue: 0,0:02:51.38,0:02:54.37,Default,,0,0,0,,To many agents, the evidence suggested an inexperienced
+Dialogue: 0,0:02:54.37,0:02:56.62,Default,,0,0,0,,jumper who may not have survived.
+Dialogue: 0,0:02:56.62,0:02:58.86,Default,,0,0,0,,Then, in 1980, the money spoke.
+Dialogue: 0,0:02:59.21,0:03:02.04,Default,,0,0,0,,On February 10th, 1980, an eight-year-old boy
+Dialogue: 0,0:03:02.04,0:03:05.28,Default,,0,0,0,,named Brian Ingram was digging in the sand
+Dialogue: 0,0:03:05.28,0:03:08.51,Default,,0,0,0,,at Tena Bar, along the Columbia River near
+Dialogue: 0,0:03:08.51,0:03:09.32,Default,,0,0,0,,Vancouver, Washington.
+Dialogue: 0,0:03:09.32,0:03:11.75,Default,,0,0,0,,He uncovered bundles of rotting twenty-dollar
+Dialogue: 0,0:03:11.75,0:03:12.15,Default,,0,0,0,,bills.
+Dialogue: 0,0:03:12.15,0:03:15.39,Default,,0,0,0,,The serial numbers matched the ransom: five thousand
+Dialogue: 0,0:03:15.39,0:03:17.41,Default,,0,0,0,,eight hundred dollars in all.
+Dialogue: 0,0:03:17.41,0:03:20.65,Default,,0,0,0,,It was the first confirmed trace of Cooper's
+Dialogue: 0,0:03:20.65,0:03:23.88,Default,,0,0,0,,money, and it is still the only one
+Dialogue: 0,0:03:23.88,0:03:24.69,Default,,0,0,0,,ever found.
+Dialogue: 0,0:03:25.04,0:03:27.42,Default,,0,0,0,,That discovery raised a harder question.
+Dialogue: 0,0:03:27.42,0:03:30.58,Default,,0,0,0,,How did part of the ransom reach a
+Dialogue: 0,0:03:30.58,0:03:32.96,Default,,0,0,0,,riverbank miles from where investigators believed
+Dialogue: 0,0:03:32.96,0:03:33.75,Default,,0,0,0,,Cooper landed?
+Dialogue: 0,0:03:33.75,0:03:36.92,Default,,0,0,0,,Did he survive and lose some of the
+Dialogue: 0,0:03:36.92,0:03:37.32,Default,,0,0,0,,money?
+Dialogue: 0,0:03:37.32,0:03:40.49,Default,,0,0,0,,Did the river carry it there after his
+Dialogue: 0,0:03:40.49,0:03:40.88,Default,,0,0,0,,death?
+Dialogue: 0,0:03:40.88,0:03:44.05,Default,,0,0,0,,Or is our picture of the jump zone
+Dialogue: 0,0:03:44.05,0:03:44.84,Default,,0,0,0,,simply wrong?
+Dialogue: 0,0:03:44.84,0:03:47.22,Default,,0,0,0,,The remaining roughly one hundred ninety-four
+Dialogue: 0,0:03:47.22,0:03:49.20,Default,,0,0,0,,thousand dollars has never surfaced.
+Dialogue: 0,0:03:49.55,0:03:52.23,Default,,0,0,0,,Even his famous name is a mistake.
+Dialogue: 0,0:03:52.23,0:03:54.15,Default,,0,0,0,,He called himself Dan Cooper.
+Dialogue: 0,0:03:54.15,0:03:55.29,Default,,0,0,0,,The initials D.B.
+Dialogue: 0,0:03:55.29,0:03:57.97,Default,,0,0,0,,came from the press, after investigators questioned
+Dialogue: 0,0:03:57.97,0:04:01.04,Default,,0,0,0,,another man with those initials who was not
+Dialogue: 0,0:04:01.04,0:04:01.80,Default,,0,0,0,,the hijacker.
+Dialogue: 0,0:04:01.80,0:04:04.87,Default,,0,0,0,,So the most famous skyjacker in America is
+Dialogue: 0,0:04:04.87,0:04:07.93,Default,,0,0,0,,remembered by a name he never used, for
+Dialogue: 0,0:04:07.93,0:04:11.00,Default,,0,0,0,,a jump no one saw, into a forest
+Dialogue: 0,0:04:11.00,0:04:12.91,Default,,0,0,0,,that never gave him back.
+Dialogue: 0,0:04:13.26,0:04:16.70,Default,,0,0,0,,In July 2016, after forty-five years, the FBI
+Dialogue: 0,0:04:16.70,0:04:19.70,Default,,0,0,0,,redirected its resources away from the active
+Dialogue: 0,0:04:19.70,0:04:20.13,Default,,0,0,0,,investigation.
+Dialogue: 0,0:04:20.13,0:04:23.57,Default,,0,0,0,,The evidence was preserved, and the Bureau said
+Dialogue: 0,0:04:23.57,0:04:26.57,Default,,0,0,0,,specific physical evidence would still be examined.
+Dialogue: 0,0:04:26.57,0:04:29.58,Default,,0,0,0,,But Cooper's identity and fate remain unproven.
+Dialogue: 0,0:04:29.58,0:04:33.02,Default,,0,0,0,,A tie he left behind, a few bundles
+Dialogue: 0,0:04:33.02,0:04:36.45,Default,,0,0,0,,of money, and a story that refuses to
+Dialogue: 0,0:04:36.45,0:04:39.46,Default,,0,0,0,,land: that is almost everything we have.
+Dialogue: 0,0:04:39.81,0:04:42.65,Default,,0,0,0,,So what do you think happened that night
+Dialogue: 0,0:04:42.65,0:04:43.35,Default,,0,0,0,,over Washington?
+Dialogue: 0,0:04:43.35,0:04:46.19,Default,,0,0,0,,Did Dan Cooper survive, spend the money quietly,
+Dialogue: 0,0:04:46.19,0:04:48.67,Default,,0,0,0,,and take his secret to the grave?
+Dialogue: 0,0:04:48.67,0:04:51.51,Default,,0,0,0,,Or did the forest keep him, and the
+Dialogue: 0,0:04:51.51,0:04:54.34,Default,,0,0,0,,river return only a fraction of the ransom?
+Dialogue: 0,0:04:54.34,0:04:57.18,Default,,0,0,0,,Tell me your theory in the comments, and
+Dialogue: 0,0:04:57.18,0:05:00.01,Default,,0,0,0,,name the state we should visit next, because
+Dialogue: 0,0:05:00.01,0:05:01.79,Default,,0,0,0,,every state has a secret.
+Dialogue: 0,0:05:01.79,0:05:02.85,Default,,0,0,0,,This was Washington's.
